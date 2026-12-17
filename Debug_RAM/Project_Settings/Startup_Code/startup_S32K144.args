@@ -1,0 +1,10 @@
+-c
+-I../SDK/platform/drivers/inc
+-I../SDK/rtos/osif
+-I../SDK/platform/drivers/src/lpuart
+-I../SDK/platform/drivers/src/ftm
+-x assembler-with-cpp
+-g3
+-mcpu=cortex-m4
+-specs=nosys.specs
+--sysroot="C:/Users/NCPC/SK32/S32DS/build_tools/gcc_b1620/gcc-6.3-arm32-eabi/arm-none-eabi/newlib"
